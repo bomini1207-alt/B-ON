@@ -8,7 +8,7 @@
 
 Claude와 Codex의 남은 사용량을 윈도우 작업 표시줄에서 바로 보여주는 앱입니다.
 
-**[설치 파일 내려받기](https://github.com/bomini1207-alt/B-ON/raw/main/BON-Setup-3.0.7.exe)** · Windows 10/11 (64비트)
+**[설치 파일 내려받기](https://github.com/bomini1207-alt/B-ON/releases/latest)** · Windows 10/11 (64비트)
 
 <img src="images/main-ko-light.png" width="360" alt="메인 화면"> <img src="images/settings-ko-light.png" width="360" alt="설정 화면">
 
@@ -24,7 +24,7 @@ Claude 데스크톱, Codex에 로그인되어 있어야 합니다. Claude 사용
 
 B:ON shows how much of your Claude and Codex usage is left, right on the Windows taskbar.
 
-**[Download the installer](https://github.com/bomini1207-alt/B-ON/raw/main/BON-Setup-3.0.7.exe)** · Windows 10/11 (64-bit)
+**[Download the installer](https://github.com/bomini1207-alt/B-ON/releases/latest)** · Windows 10/11 (64-bit)
 
 <img src="images/main-en-light.png" width="360" alt="Main window"> <img src="images/settings-en-light.png" width="360" alt="Settings">
 
